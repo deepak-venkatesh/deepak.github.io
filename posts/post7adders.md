@@ -42,6 +42,23 @@ A half adder adds two bits. A bit is like we mentioned before a 0 or 1 (in the w
 </div>
 
 
+## Half Adder with ICs
+
+This is the first level of 'electronic' abstraction. We replace the transistors with Integrated Circuits specifically SN74HC86N (XOR Gates), SN74HC08N (AND Gates). The data sheets for these are freely available by the chip manufacturer. Since the URL can change I am not pasting those here. The truth table remains the same as this implementation is only an abstraction. The circuit is below and the video demonstration by my kids follow that. 
+
+![](../assets/half-adder-ic.png){.responsive-img}
+<center> <small>Half Adder</small> </center>
+
+<div class="video-container video-landscape">
+  <iframe
+    src="https://www.youtube.com/embed/wUdpSBrpLt8"
+    title="Half Adder"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    allowfullscreen>
+  </iframe>
+</div>
+
+
 
 
 _Last Updated: 19 Oct 2026_
